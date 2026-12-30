@@ -1,7 +1,7 @@
 {
   "name": "cpp-auto-format-idle",
   "displayName": "C++ Auto Format (Idle)",
-  "description": "Format edited C and C++ lines as you type. 在输入停顿、分号、右花括号或换行时，整理修改行的空格与缩进。",
+  "description": "Format edited C and C++ lines as you type. Keep your line breaks and indentation style without saving first.",
   "publisher": "Zevriel",
   "version": "0.3.1",
   "engines": {
