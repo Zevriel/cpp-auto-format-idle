@@ -1,0 +1,61 @@
+{
+  "name": "cpp-auto-format-idle",
+  "displayName": "C++ Auto Format (Idle)",
+  "description": "Format edited C and C++ lines as you type. 在输入停顿、分号、右花括号或换行时，整理修改行的空格与缩进。",
+  "publisher": "Zevriel",
+  "version": "0.3.1",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "extensionDependencies": [
+    "ms-vscode.cpptools"
+  ],
+  "categories": [
+    "Formatters",
+    "Other"
+  ],
+  "activationEvents": [
+    "onLanguage:cpp",
+    "onLanguage:c"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "configuration": {
+      "title": "C++ Auto Format (Idle)",
+      "properties": {
+        "cppAutoFormat.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "%enabled%"
+        },
+        "cppAutoFormat.live": {
+          "type": "boolean",
+          "default": true,
+          "description": "%live%"
+        },
+        "cppAutoFormat.delay": {
+          "type": "number",
+          "default": 300,
+          "minimum": 100,
+          "maximum": 10000,
+          "description": "%delay%"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "test": "node --test test/extension.test.js"
+  },
+  "author": {
+    "name": "Zevriel"
+  },
+  "keywords": [
+    "C",
+    "C++",
+    "cpp",
+    "clang-format",
+    "formatting",
+    "indentation",
+    "format on type"
+  ]
+}

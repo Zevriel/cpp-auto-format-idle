@@ -1,0 +1,5 @@
+{
+  "enabled": "Automatically format modified lines in the active C or C++ editor.",
+  "live": "Keep line breaks and apply only spacing and indentation. Trigger immediately on a semicolon, closing brace or newline. Turn off for ordinary range formatting after a pause.",
+  "delay": "Wait this many milliseconds after ordinary input. Immediate triggers in live mode ignore this delay."
+}
